@@ -1,0 +1,6 @@
+pika
+pymongo
+dash
+pandas
+plotly
+websocket-client
